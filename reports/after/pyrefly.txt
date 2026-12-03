@@ -1,0 +1,2 @@
+ INFO Checking project configured at `/home/shfdis/testing/task6/pyrefly.toml`
+ INFO 0 errors

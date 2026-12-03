@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.pytest_cache/
+.pyrefly/
+reports/factual.md
+server/db/
+server/accounts.*
+server/accounts.tmp/
